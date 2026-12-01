@@ -1,0 +1,27 @@
+{
+  "terms": {
+    "工作台": "workspace"
+  },
+  "rows": [
+    {
+      "id": "P1",
+      "zh": "欢迎 {name} 进入工作台",
+      "en": "Welcome {name} to the workspace"
+    },
+    {
+      "id": "P2",
+      "zh": "剩余 {count} 分钟",
+      "en": "Minutes left"
+    },
+    {
+      "id": "P3",
+      "zh": "打开工作台",
+      "en": "Open the console"
+    },
+    {
+      "id": "P4",
+      "zh": "用 {a} 替换 {b}",
+      "en": "Replace {b} with {a}"
+    }
+  ]
+}
